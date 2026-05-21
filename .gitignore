@@ -1,0 +1,26 @@
+# Databases
+*.sqlite
+*.db
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Log files
+*.log
+app.log
+
+# App backups and temporary files
+backups/
+exports/
+.idea/
